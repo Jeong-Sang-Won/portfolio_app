@@ -39,7 +39,7 @@ export function HeroSection() {
         <div className="max-w-3xl">
           <h1 className="text-4xl md:text-6xl font-bold mb-4">
             안녕하세요, <br />
-            <span className="text-primary">홍길동</span>입니다.
+            <span className="text-green-500">홍길동</span>입니다.
           </h1>
           
           <div className="h-8 mb-6">
